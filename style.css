@@ -9,3 +9,4 @@ button{border:0;border-radius:10px;padding:12px 28px;margin:6px;font:inherit;fon
 button:disabled{opacity:.4;cursor:default}
 footer,small{color:#9a8c5c}
 a{color:#D4AF37}
+select{background:#111;color:#f4efe0;border:1px solid #D4AF37;border-radius:8px;padding:8px;font:inherit;margin:4px 8px}

@@ -11,13 +11,21 @@
 <main>
 <h1>Trade Replay Game</h1>
 <p>Will the price be higher or lower after the next 10 candles?</p>
+<p>
+<label>Market <select id="symbol">
+<option value="BTCUSDT">Bitcoin</option><option value="ETHUSDT">Ethereum</option><option value="SOLUSDT">Solana</option><option value="BNBUSDT">BNB</option><option value="PAXGUSDT">Gold</option>
+</select></label>
+<label>Time frame <select id="tf">
+<option value="15m">15 minutes</option><option value="1h">1 hour</option><option value="4h" selected>4 hours</option><option value="1d">1 day</option>
+</select></label>
+</p>
 <p id="badge" aria-live="polite"></p>
 <canvas id="c" width="760" height="360" aria-label="Candlestick chart"></canvas>
 <h2 id="msg" aria-live="polite"></h2>
 <button id="buy">Buy</button><button id="sell">Sell</button><button id="next" hidden>Next round</button>
 <p id="source"></p>
 <p id="score"></p>
-<small>Practice game using historical BTCUSDT data from Anmol Database. Past moves do not predict the future. Not financial advice.</small>
+<small>Practice game using historical market data. Gold is tracked through a gold-backed token, so it can differ slightly from spot gold. Past moves do not predict the future. Not financial advice.</small>
 <footer><p>Made by <a href="https://github.com/AnmolKing03" target="_blank" rel="noopener">Anmol Ratan</a></p></footer>
 </main>
 <script src="script.js"></script>
