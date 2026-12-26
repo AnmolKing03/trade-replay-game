@@ -1,0 +1,11 @@
+/* Copyright (c) 2026 Anmol Ratan. All rights reserved. */
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#241d08,#000 55%);min-height:100vh;color:#f4efe0;font:16px/1.6 system-ui,sans-serif;padding:20px;text-align:center}
+main{max-width:760px;margin:auto}
+h1{color:#D4AF37;margin:0}
+canvas{width:100%;background:#0d0d0d;border:1px solid #3a3116;border-radius:14px}
+button{border:0;border-radius:10px;padding:12px 28px;margin:6px;font:inherit;font-weight:700;color:#000;cursor:pointer;background:#D4AF37}
+#buy{background:#3ddc84}#sell{background:#ff6b6b}
+button:disabled{opacity:.4;cursor:default}
+footer,small{color:#9a8c5c}
+a{color:#D4AF37}

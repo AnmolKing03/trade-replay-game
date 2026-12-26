@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 Anmol Ratan. All rights reserved. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade Replay Game | Anmol Ratan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Trade Replay Game</h1>
+<p>Will the price be higher or lower after the next 10 candles?</p>
+<p id="badge" aria-live="polite"></p>
+<canvas id="c" width="760" height="360" aria-label="Candlestick chart"></canvas>
+<h2 id="msg" aria-live="polite"></h2>
+<button id="buy">Buy</button><button id="sell">Sell</button><button id="next" hidden>Next round</button>
+<p id="source"></p>
+<p id="score"></p>
+<small>Practice game using historical BTCUSDT data from Anmol Database. Past moves do not predict the future. Not financial advice.</small>
+<footer><p>Made by <a href="https://github.com/AnmolKing03" target="_blank" rel="noopener">Anmol Ratan</a></p></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
