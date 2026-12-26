@@ -1,2 +1,14 @@
 # trade-replay-game
-Can you read the chart? Replay real Bitcoin candles, choose Buy or Sell, and test your call. Made by Anmol Ratan.
+Trade Replay Game
+
+Read a real Bitcoin chart without knowing the date. Choose Buy or Sell and watch the next 10 candles replay.
+
+**Play:** https://anmolking03.github.io/trade-replay-game/
+
+- Historical BTCUSDT 4H candles from Binance
+- Score, win rate and streak
+- Built with HTML, CSS and JavaScript
+
+For fun and practice only. Not financial advice.
+
+Made by Anmol Ratan
